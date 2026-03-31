@@ -5,7 +5,7 @@
         xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
         xmlns:local="clr-namespace:SimpleCalcWPF"
         mc:Ignorable="d"
-        Title="MainWindow" Height="510" Width="400" ResizeMode="NoResize">
+        Title="Simple Calculator" Height="510" Width="400" ResizeMode="NoResize">
     
     <Grid Background="DimGray">
         <Grid Height="480" Width="380" HorizontalAlignment="Center" VerticalAlignment="Center">

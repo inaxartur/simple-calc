@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("SimpleCalcWPF")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+b30cab74cdd8f96695813aecc1918f97117725c1")]
 [assembly: System.Reflection.AssemblyProductAttribute("SimpleCalcWPF")]
 [assembly: System.Reflection.AssemblyTitleAttribute("SimpleCalcWPF")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

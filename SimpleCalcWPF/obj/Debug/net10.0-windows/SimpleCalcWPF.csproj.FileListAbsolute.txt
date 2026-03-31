@@ -18,3 +18,4 @@ C:\Users\artig\source\repos\SimpleCalcWPF\SimpleCalcWPF\obj\Debug\net10.0-window
 C:\Users\artig\source\repos\SimpleCalcWPF\SimpleCalcWPF\obj\Debug\net10.0-windows\SimpleCalcWPF.pdb
 C:\Users\artig\source\repos\SimpleCalcWPF\SimpleCalcWPF\obj\Debug\net10.0-windows\SimpleCalcWPF.genruntimeconfig.cache
 C:\Users\artig\source\repos\SimpleCalcWPF\SimpleCalcWPF\obj\Debug\net10.0-windows\ref\SimpleCalcWPF.dll
+C:\Users\artig\source\repos\SimpleCalcWPF\SimpleCalcWPF\obj\Debug\net10.0-windows\SimpleCalcWPF.sourcelink.json
